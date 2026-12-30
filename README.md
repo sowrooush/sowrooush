@@ -23,8 +23,7 @@ sowrooush@apexmine:~$ whoami
   │  name      :  Sowrooush                            │
   │  age       :  18                                   │
   │  role      :  Co-Founder @ Apex Mine               │
-  │  partners  :  2                                    │
-  │  location  :  Iran 🇮🇷                              │
+  │  partners  :  3                                    │
   └────────────────────────────────────────────────────┘
 
 sowrooush@apexmine:~$ cat responsibilities.txt
